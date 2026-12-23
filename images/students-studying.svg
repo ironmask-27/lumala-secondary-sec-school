@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520" role="img" aria-label="Students Studying placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F3D2E" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#0F3D2E" stop-opacity="0.78"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#bg)"/>
+  <rect x="24" y="24" width="752" height="472" rx="12" fill="none" stroke="#C89B3C" stroke-width="2" stroke-dasharray="10 6" stroke-opacity="0.65"/>
+  <g transform="translate(400,220)" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">
+    <circle cx="0" cy="-35" r="28" fill="#C89B3C" fill-opacity="0.18" stroke="#C89B3C" stroke-width="2"/>
+    <path d="M-12 -30 L-3 -42 L4 -33 L9 -39 L14 -30 Z" fill="#C89B3C"/>
+    <text y="22" font-size="26" font-weight="700" fill="#FFFFFF">Students Studying</text>
+    <text y="54" font-size="15" fill="#C89B3C" font-weight="600">AUTHENTIC PHOTOGRAPH PLACEHOLDER</text>
+    <text y="82" font-size="13" fill="#FFFFFF" fill-opacity="0.82">Replace with authentic photograph of students studying</text>
+    <text y="108" font-size="12" fill="#FFFFFF" fill-opacity="0.6">NECTA Centre S3280 • Ilemela, Mwanza</text>
+  </g>
+</svg>
